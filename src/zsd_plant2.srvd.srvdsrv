@@ -1,0 +1,4 @@
+@EndUserText.label: 'Plant data'
+define service ZSD_PLANT2 {
+  expose ZI_PLANT1;
+}

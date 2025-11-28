@@ -1,0 +1,4 @@
+@EndUserText.label: 'IRN Details'
+define service ZSD_PLANTADDRESS2 {
+  expose ZI_PLANTADDRESS1;
+}

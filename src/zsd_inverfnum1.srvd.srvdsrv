@@ -1,0 +1,4 @@
+@EndUserText.label: 'IRN Detail'
+define service ZSD_INVERFNUM1 {
+  expose ZUI_INVREFNUM1;
+}

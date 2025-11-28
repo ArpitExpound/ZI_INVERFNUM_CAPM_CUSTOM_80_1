@@ -1,0 +1,4 @@
+@EndUserText.label: 'IRN Details'
+define service ZSC_INCOTERM {
+  expose Z_C_INCOTERM;
+}
